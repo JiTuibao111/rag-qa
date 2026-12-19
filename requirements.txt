@@ -1,0 +1,10 @@
+openai>=1.30
+chromadb>=0.5
+python-dotenv>=1.0
+requests>=2.31
+fastapi>=0.110
+uvicorn[standard]>=0.27
+python-multipart>=0.0.9
+streamlit>=1.33
+pypdf>=4.0
+python-docx>=1.1
